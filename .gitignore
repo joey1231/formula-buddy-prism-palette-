@@ -1,0 +1,23 @@
+# Loose PNGs (duplicates — the real screenshots live in /screenshots/)
+/AI configuration.png
+/n8n-workflow and test.png
+/telegram-test.png
+/test 2 telegram.png
+/test on chat.png
+/13-chat-medical-fallback.png
+
+# Secrets / local env
+.env
+.env.local
+*.key
+*.pem
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
